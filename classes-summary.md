@@ -11,3 +11,17 @@ Hoje, exploramos o cursor em seu estado inicial, sem configurações ou plugins.
 ### Aula 3 - Executando o Plano no Cursor
 
 Nesta aula, explorei a arquitetura de um projeto e a escolha de ferramentas para otimizar o desenvolvimento. Falei sobre a eficácia do Codex em comparação ao Cursor, especialmente em tarefas de exploração de codebases grandes. Demonstrei como realizar um planejamento detalhado e a importância de interagir com a LLM de forma clara. Abordei também a configuração de ferramentas, gerenciamento de repositórios Git e a execução de tarefas automáticas, destacando a importância de um bom planejamento para evitar erros.
+
+### Aula 4 - Entendendo MCP e Skills na Prática
+
+- Material complementar: [GitHub - vedovelli/Rocketseat-Vedovelli-Workshop-1](https://github.com/vedovelli/Rocketseat-Vedovelli-Workshop-1)
+
+Nesta aula, explorei o Model Context Protocol (MCP), que permite que modelos de linguagem interajam com APIs externas. Discuti suas vantagens e desafios, como a necessidade de descrições detalhadas para as ferramentas. Apresentei as "skills", que são instruções que ajudam a LLM a executar tarefas específicas sem sobrecarregar o contexto. Também abordei o uso de sub-agentes e como eles podem especializar tarefas. Por fim, demonstrei como configurar um MCP e utilizei o Context7 para comparar bibliotecas de validação.
+
+### Aula 5 - Anatomia de uma Skill na prática
+
+Na aula de hoje, explorei a criação de uma skill chamada VED Add Customization, que ajuda a gerenciar conflitos ao integrar código de um repositório pai. Discuti a importância de seguir um protocolo rigoroso para customizações, como usar branches de feature e realizar pull requests. Também abordei a necessidade de documentar alterações e verificar o estado do código antes de fazer modificações. Por fim, destaquei cuidados com a segurança ao utilizar skills, evitando injeções maliciosas.
+
+### Aula 6 - MCPs, memória e agentes paralelos
+
+Na aula de hoje, explorei como utilizar o Basic Memory Cloud como um "segundo cérebro" para armazenar e acessar informações sobre projetos de desenvolvimento. Demonstrei como autenticar e salvar planos, além de gerar um "brag document" com as realizações. Também abordei a importância dos MCPs e como eles podem otimizar o fluxo de trabalho. Por fim, introduzi o conceito de skills, que permitem personalizar e expandir as funcionalidades do Cloud, facilitando o gerenciamento de projetos e tarefas.
